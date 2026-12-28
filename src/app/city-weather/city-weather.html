@@ -1,0 +1,10 @@
+<article class="city-weather">
+  <h2 class="city-weather__name">{{ name() }}, {{ country() }}</h2>
+  <p class="city-weather__date">{{ date }}</p>
+  <p class="city-weather__temp">
+    <img class="city-weather__icon" [src]="iconUrl()" alt="" width="100" height="100" />
+    {{ roundedTemp() }}<sup class="city-weather__unit">°C</sup>
+  </p>
+  <p class="city-weather__description">{{ description() }}</p>
+  <p class="city-weather__wind">Wind: {{ windSpeed() }} m/s</p>
+</article>

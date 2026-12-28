@@ -1,1 +1,35 @@
-/* You can add global styles to this file, and also import other style files */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+
+  color: #2b311d;
+  background: #f9ffec;
+}
+
+.spinner {
+  display: block;
+
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0 auto;
+
+  border: 0.25rem solid #d9decf;
+  border-top-color: #6a9c00;
+  border-radius: 50%;
+
+  animation: spinner-rotate 0.8s linear infinite;
+}
+
+@keyframes spinner-rotate {
+  to {
+    rotate: 1turn;
+  }
+}

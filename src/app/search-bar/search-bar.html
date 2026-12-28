@@ -1,0 +1,31 @@
+<form class="search-bar" role="search" (ngSubmit)="searched.emit(query())">
+  <input
+    #input
+    class="search-bar__input"
+    type="text"
+    name="query"
+    placeholder="Bratislava, Trnava, Piešťany"
+    aria-label="Cities separated by commas"
+    autocomplete="off"
+    enterkeyhint="search"
+    autofocus
+    [(ngModel)]="query"
+  />
+  @if (query()) {
+    <button
+      class="search-bar__button search-bar__button--clear"
+      type="button"
+      aria-label="Clear"
+      (click)="cleared.emit(); query.set(''); input.focus()"
+    >
+      <svg class="search-bar__icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m7 7 10 10M17 7 7 17" />
+      </svg>
+    </button>
+  }
+  <button class="search-bar__button" type="submit" aria-label="Search">
+    <svg class="search-bar__icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="m20 20-4.5-4.5M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z" />
+    </svg>
+  </button>
+</form>

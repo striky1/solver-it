@@ -1,0 +1,57 @@
+.search-bar {
+  display: flex;
+
+  border: 1px solid #d9decf;
+  border-radius: 1.5rem;
+  background: #fff;
+
+  &:focus-within {
+    border-color: #6a9c00;
+    box-shadow: 0 0 0 1px #6a9c00;
+  }
+
+  &__input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.875rem 0 0.875rem 1.5rem;
+
+    font: inherit;
+
+    border: 0;
+    outline: 0;
+    color: inherit;
+    background: none;
+  }
+
+  &__button {
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+
+    width: 3.5rem;
+    padding: 0;
+
+    border: 0;
+    border-radius: 1.5rem;
+    color: #656d54;
+    background: none;
+
+    &:focus-visible {
+      outline: 2px solid #6a9c00;
+      outline-offset: -0.375rem;
+    }
+
+    &--clear {
+      width: 2.5rem;
+    }
+  }
+
+  &__icon {
+    width: 1.5rem;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+  }
+}
